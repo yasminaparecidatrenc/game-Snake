@@ -344,12 +344,3 @@ resetGame();
 # Renderiza o jogo no Streamlit
 components.html(game_html, height=580)
 
-# Tabela informativa usando Pandas
-st.divider()
-st.subheader("Tabela de Frutas e Pontuação")
-frutas_df = pd.DataFrame({
-    "Fruta": ["🍎 Maçã", "🍌 Banana", "🍒 Cereja", "🍇 Uva", "🍉 Melancia", "🍓 Morango", "🍊 Laranja"],
-    "Valor (Pontos)": [1, 1, 1, 1, 1, 1, 1],
-    "Efeito": ["+1 Tamanho"] * 7
-})
-st.dataframe(frutas_df, use_container_width=True, hide_index=True)
